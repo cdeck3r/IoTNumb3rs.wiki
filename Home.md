@@ -14,3 +14,8 @@ IoT Infografiken enthalten Prognosen und Zahlenmaterial über das Potential und 
 **Vorgehen:** Agile Planung im Team und Sprints mit messbaren Teilzielen
 
 **Zeitraum:** Oktober 2018 - Januar 2019
+
+## Inhalte
+
+[IoTNumb3rs Gitbook](https://cdeck3r-docs.gitbook.io/iotnumb3rs/)
+
